@@ -1,0 +1,8 @@
+[SUBMISSION METADATA]
+1. Participant Name: Mohammed Aasif
+2. Design Title / Name: Train Departure Board
+3. Tool Used: Figma
+4. Theme / Category: Youth / Lifestyle & Fitness (Digital)
+5. Concept Rationale:
+Train Departure Board sets the time on four large amber split-flaps inside a navy station frame, so it reads at a glance. Below, a little local train follows a curved railway line from origin to terminus as your daily steps add up, with the progress clicking over on small flaps. Reach the goal and the train pulls in, the line turns signal green and the board flips to ARRIVED.
+6. File Access Link / Package Name: https://www.figma.com/design/cFEgcSZXeOMwjRlZZRG0JA/Train-Departure-Board---Titan-WF-2026?node-id=0-1&t=hcxW9s2dhEBHb1fE-1

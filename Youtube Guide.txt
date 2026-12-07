@@ -1,0 +1,410 @@
+Chapter 1: Program introduction
+1:051 minute, 5 seconds[music]
+1:131 minute, 13 seconds[music]
+1:341 minute, 34 secondsHello. Hi everyone.
+1:371 minute, 37 secondsHope you all are doing well and welcome to the watch face design challenge 2026 introductory session. So in today's
+1:471 minute, 47 secondssession we will be covering about everything and anything about the program about what you'll get uh like
+1:541 minute, 54 secondswhat are the prize pool what all benefits you'll get by participating in this program any tips or tricks so that
+2:012 minutes, 1 secondyou have a best watch face design so let's start with our today's session I am Shvi and I will be your host for the
+2:102 minutes, 10 secondsday so now I would like to invite our speaker for the day veh Singh she is a senior executive designer at Titan
+2:182 minutes, 18 secondscompany limited so let's welcome her hi veui hi Chevy how are you how are you
+2:272 minutes, 27 secondsall good all good so web the stage is all yours and I know each and every participant who is
+2:342 minutes, 34 secondswatching this session is really excited about today's session so yeah let's start hello hello hello everyone very nice to
+2:422 minutes, 42 secondsfinally be live and be talking to a lot of you all. Uh Kasa Chala sub would love to see some comments regarding the same
+2:522 minutes, 52 secondson how everyone is doing. Uh I hope the watch face submissions have also begun and is in full force right now. Um and a
+3:023 minutes, 2 secondslittle bit about me. I'm Vibui. I work here as a designer at Titan. And just a disclaimer before we begin. If there's
+3:103 minutes, 10 secondsany questions, any doubts at any slide anywhere, Abi later, Kabibi, you can feel free to comment it in the comment
+3:183 minutes, 18 secondssection and I would love to answer those. And before we begin, can we get like a quick thumbs up in the comment section from everybody?
+3:283 minutes, 28 secondsI I can already see a few comments coming. Hello. Hello.
+Chapter 2: Brand and challenge overview
+3:363 minutes, 36 secondsYeah. Okay. So before we begin, I would like to give a little introduction about the company itself. Uh as we all know,
+3:433 minutes, 43 secondsTitan is one of India's most India's leading lifestyle brands and with the increased digitalization of everything
+3:523 minutes, 52 secondsnowadays and the world. Titan has also uh moved a little ahead of the traditional watches and we have come up
+4:014 minutes, 1 secondwith our smart watches and we have two brands fast track smart and Titan smart and we have a 1 kole plus smartwatch
+4:104 minutes, 10 secondsusers for both the apps and we have a monthly active user base of 15 lakhs in
+4:164 minutes, 16 secondstotal which is also an which is also an a chance for all of you to have your designs be shown to more than 15 lakh
+4:254 minutes, 25 secondspeople and for 15 lakh users to use them as well. So those are the amount of people that will engage with the app and in return engage with your designs too.
+4:354 minutes, 35 secondsAnd thus our our main goal is to just uh have endless design possibilities and to
+4:444 minutes, 44 secondsjust like keep innovating our designs and keep innovating our watches and watch faces together. We also have 4.8 8
+4:524 minutes, 52 secondsstars rating on Titan Smart and 4.2 stars rating on fast track smart.
+4:584 minutes, 58 secondsUh I already see two questions. Is the challenge specifically about designing smart watch watch faces or there are
+5:065 minutes, 6 secondsmultiple design categories? Uh for this h design hackathon it is specifically only to design smart watch watch faces
+5:145 minutes, 14 secondsand uh you can use Figma and Adobe alternative tools but uh we would need a
+5:225 minutes, 22 secondsproper packaged design file of it which would include the fonts or the design with the links and all of the graphics that you use.
+Chapter 3: Understanding watch faces
+5:325 minutes, 32 secondsUh coming to about the hackathon uh our main focus is to reimagine the smartwatch phase like as like we have a
+5:415 minutes, 41 secondshome screen for our smart smartphones in the similar way we have a watch face for the smartwatch and we just want to
+5:505 minutes, 50 secondsuh we just want the participants to get into the shoes of the users and to imagine what they would want to see in a
+5:575 minutes, 57 secondswatch face and apply their user experience and visual design expertise.
+6:036 minutes, 3 secondsto craft original watch face concepts which would also enhance everyday wearable experience and thus shape the
+6:126 minutes, 12 secondsfuture of wristbased human computer interaction. So the main goal is to just design watch faces that you think you
+6:196 minutes, 19 secondswould also use in the future or any other user would be interested to use and it needs to have a combination of
+6:256 minutes, 25 secondsboth aesthetics and a usability factor just it's also looking good but also the user would want to use it every day and
+6:346 minutes, 34 secondswould give him some kind of a motivation to wear the watch every day. Yeah. Uh can we go to the next slide?
+Chapter 4: Design features and add-ons
+6:436 minutes, 43 secondsOkay. Coming to what is a watch face? As as I as I just told a watch face is like the home screen of a smartwatch. It is
+6:526 minutes, 52 secondsthe most viewed screen on a variable device. And um whenever we buy anything also we often look at how the product is
+7:017 minutes, 1 secondlooking. So similarly whenever somebody buys a smartwatch also they look at how the watch face is looking and how it
+7:087 minutes, 8 secondslooks on their wrist. And thus a watch face becomes a very integral and very important part of a smartwatch.
+7:167 minutes, 16 secondsWe the smartwatch the smartwatch face also include also combines design functionality and personalization
+7:237 minutes, 23 secondstogether. It gives enough freedom for the user to also personalize whatever he wants on the watch face and also gives
+7:327 minutes, 32 secondsdesign plus functionality together. And um like like we just said uh it should
+7:397 minutes, 39 secondshave a usability factor but also look very visually appealing to the users.
+7:477 minutes, 47 secondsCan we go to the next slide?
+7:497 minutes, 49 secondsYeah. Uh so apart from time which is a very important part of a watch face and that should be the first thing that the
+7:577 minutes, 57 secondsuser is able to see very clearly and within a fraction of second they can be able to tell the time but apart from the
+8:068 minutes, 6 secondstime you can also add in other details like A.M. P.M. or the day or date and a
+8:138 minutes, 13 secondsfew additional add-ons as well. This is all upon your choice. If you want to add you can add. If you don't want to add also it's fine. You can just have a
+8:228 minutes, 22 secondswhole concept regarding only with the time. But in a in the add-ons we have a few options. You can add in some health
+8:298 minutes, 29 secondsmetrics which can include steps, calories, heart rate, distance covered,
+8:368 minutes, 36 secondsetc. Or some kind of activity tracking which can be both outdoor and indoor activities. Uh it can be any sports that
+8:448 minutes, 44 secondsthey want to track on the watch face and they want to see it on the watch face.
+8:488 minutes, 48 secondsIt can be anything. You can also add in some weather information or a battery status option. And there are like a lot
+8:578 minutes, 57 secondsof options that you can add. You can also add in more customizable complications.
+9:039 minutes, 3 secondsIt's all upon your choice. It's all upon your creativity and how you get out of the box and think out of the box and uh
+9:119 minutes, 11 secondsthink from a from the user's perspective also but also give like a unique solution to watch phases and a unique idea.
+Chapter 5: Prizes and incentives
+9:249 minutes, 24 secondsYeah. Coming to the most exciting part which is what the participants would get out of this. We have really exciting
+9:309 minutes, 30 secondsprize money. The first place would get rupees 50,000 and the second place would get 35,000
+9:389 minutes, 38 secondsrupees and the third place would get 20,000 rupees. But that is not all. You can also get a chance to intern at Titan
+9:469 minutes, 46 secondsSmart and your designs would be featured on the Titan Smart World app and FastJack Smart World app and can be used by millions of users across the country.
+9:589 minutes, 58 secondsAnd you will obviously be receiving official certificates and a shout out on official Titan pages. And uh I'm pretty
+10:0610 minutes, 6 secondssure that this prize money and this all of these prizes would be really motivating for everybody to submit all of your designs and to like create very unique designs.
+10:1910 minutes, 19 secondsCan we go to the next slide?
+Chapter 6: Design principles and tips
+10:2410 minutes, 24 secondsExcuse me. Uh coming to the themes, we don't have any particular theme as such.
+10:3010 minutes, 30 secondsWe have an open innovation, your imagination, your style. We want you to think out of the box, break the
+10:3710 minutes, 37 secondsboundaries and to just reimagine the whole experience of smartwatch and you can experiment with bold concepts with
+10:4510 minutes, 45 secondsdifferent color options, color gradients, explore unique visual styles and just create a watch face that maybe
+10:5210 minutes, 52 secondsyou have also never seen and nobody has ever seen. But that could be a really great idea and you can think freely. You can design boldly. You just have to
+11:0111 minutes, 1 secondinnovate beyond the dial. It can be something very simple also. It can be something very extravagant also. But a
+11:0911 minutes, 9 secondsfew tips before you start. As we said, time is very essential. The display time should be visible and it should also
+11:1811 minutes, 18 secondshave a visual hierarchy where the time is clearly uh clearly larger than all of the other
+11:2511 minutes, 25 secondsother elements on the watch face. You can add the date, day, weather, battery, steps, etc. All of those are optional.
+11:3311 minutes, 33 secondsIt is all upon your wish if you want to add it or not. Um we also have we would also want all of the important
+11:4211 minutes, 42 secondsinformation to be in the inner circle because if any important information is towards the outer circle, it would
+11:5011 minutes, 50 secondsunfortunately not be able we would not be able to implement them. And uh we would recommend to have the outer ring
+11:5811 minutes, 58 secondswith only decorative elements and any graphics any elements that you would like to add extra. Keep all of the
+12:0612 minutes, 6 secondscomplications all of the data points inside the inner circle.
+12:1112 minutes, 11 secondsComing to in terms of color usage, we would like you to follow a 6030 10 rule
+12:1712 minutes, 17 secondswhere you have 60% the primary color, 30% secondary color and 10% the accent color.
+12:2812 minutes, 28 secondsNow, for example, if black is your primary color, your secondary color could be gray and maybe an accent color
+12:3612 minutes, 36 secondscould be something very contrast to both of the colors like maybe orange. So, that would give a little differentiation
+12:4412 minutes, 44 secondsin your watch face and also make all of the important points visible. But this is just an example. It could you could
+12:5412 minutes, 54 secondsuse any different colors and any different primary colors or any different secondary colors.
+13:0113 minutes, 1 second[clears throat] Um coming to the next point, choose the right fonts. We would require you to use only fonts that are free and you can commercially use them.
+13:1213 minutes, 12 secondsWe have also mentioned it in the design kit where you can find different fonts that are commercially free and you can
+13:2113 minutes, 21 secondsuse all of those fonts. You can search it up on those sites. There are a lot of sites like the font or we have mentioned
+13:2813 minutes, 28 secondsit it in the design kit. You can go through it and use only fonts that are commercially free. And we do not want
+13:3613 minutes, 36 secondsany fonts which have a subscription added to it. Like in the Adobe suit you do have Adobe fonts but we would
+13:4513 minutes, 45 secondsrecommend to not use any Adobe fonts.
+13:5213 minutes, 52 secondsWe would also want all of the participants to keep the idea very original and to make something that is
+14:0014 minutesnot copied from anywhere and to not include any logos in any of the designs.
+Chapter 7: Technical specifications
+14:1014 minutes, 10 secondsUh a lot of participants had a doubt of the shapes and the resolution. But you
+14:1614 minutes, 16 secondscan uh create watch faces for both round and square shaped watch faces. Uh we
+14:2314 minutes, 23 secondshave given the required dimensions and in pixels which you can just go and put
+14:3014 minutes, 30 secondsit in your design and you will easily get all of this on Adobe Illustrator or Figma. So these are the dimensions
+14:3914 minutes, 39 secondsfor circle and we have a lot of dimension options for square as well. You can choose one
+14:4814 minutes, 48 secondsor multiple shapes or multiple dimensions. Anything everything is upon your wish. You can maybe do two from square or two from circle or maybe all.
+14:5914 minutes, 59 secondsIf you want to go wild you can do that also.
+15:0515 minutes, 5 secondsSo these are a few options for square and these are a few more options under square shaped watch faces.
+Chapter 8: Submission process
+15:1715 minutes, 17 secondsUh coming to the submissions we would require you can submit up to 20 designs
+15:2415 minutes, 24 secondsper participant. So you can submit 10 designs for Adobe and 10 designs for Figma. Now the number of watch faces you
+15:3215 minutes, 32 secondssubmit is not something that we are checking. You can submit as many as you want and if you have a particular theme
+15:4115 minutes, 41 secondsthat you would like to follow for 10 watch faces and five other for different theme you can do that as well. We are we
+15:5015 minutes, 50 secondsare open to any amount of submissions in terms of watch face designs.
+15:5515 minutes, 55 secondsUm but yeah the limit is 10 for Adobe while submitting and 10 for Figma.
+Chapter 9: Design hierarchy and rules
+16:0716 minutes, 7 secondsUh coming to few design principles which are very important when it comes to designing a watch face. Uh we would want
+16:1716 minutes, 17 secondsyou to think out of the box but also to create something that has a little bit of simplicity. And by simplicity we mean
+16:2516 minutes, 25 secondsit should just have a balance from the top to the bottom. And there should you can add in a lot of elements, a lot of
+16:3416 minutes, 34 secondscomplications, but it should be clutter-free. It should not feel very overwhelming to look at. It should have
+16:4316 minutes, 43 secondseverything distanced properly, everything spaced out properly, and all of the important information should be visible at first glance.
+16:5416 minutes, 54 secondsUh, when it comes to legibility, we would want the time to be easy to read and to have a strong contrast. Like we
+17:0317 minutes, 3 secondsmentioned, you can use the 6030 10 rule for colors, but the 10% of color that
+17:1017 minutes, 10 secondsyou're adding should only be for the very important information that you would want the user to see first on in
+17:1817 minutes, 18 secondsthe watch face. And uh we also know that a smartwatch is pretty small in size. So the watch face is even smaller in size.
+17:2817 minutes, 28 secondsSo we would not want the font size to go less than 21 pixels and the icon size to be less than 25 pixels because if these
+17:3717 minutes, 37 secondsare less than the required pixels then we would unfortunately have to disqualify your design and we will not
+17:4517 minutes, 45 secondsbe able to implement those. So I would make sure that the fonts are commercially free and the sizes are
+17:5417 minutes, 54 secondssomething that you keep in mind and uh you are free to go about the visual idea, the visual concept for your
+18:0218 minutes, 2 secondsdesign. But it is recommended to have a visual hierarchy where you can prioritize time first and then all of
+18:1118 minutes, 11 secondsyour remaining elements. Any complication, any day, date, any secondary information would be coming
+18:1918 minutes, 19 secondsafter that. And uh we would also like you to avoid adding logo in any of the
+18:2618 minutes, 26 secondsdesigns. Please do not add any logo of Titan or Fastrack or Titan Smart or Fast Smart.
+18:3418 minutes, 34 secondsSo yeah, these are few important design principles that we would recommend you think about and go through.
+Chapter 10: Winning design criteria
+18:4418 minutes, 44 secondsUh what makes a winning watch face is a combination of five things that you should keep in mind when you're thinking of a concept or thinking of any ideas.
+18:5718 minutes, 57 secondsFirstly, we would need some originality.
+19:0019 minutesWe do not want anything that already exists.
+19:0419 minutes, 4 secondsWe want something unique, something out of the box, something that users have not seen before and something that
+19:1219 minutes, 12 secondshonestly reflects a little of you and a little bit of your creativity.
+19:1919 minutes, 19 secondsAnd corresponding to that, we would also need some aesthetics, a strong visual
+19:2619 minutes, 26 secondsappeal to the watch face. and to your whole concept to your whole idea and
+19:3319 minutes, 33 secondssomething that is also very easy to understand.
+19:3819 minutes, 38 secondsSo I think all of these points can be very easily balanced with each other so that your idea also comes out and at the
+19:4719 minutes, 47 secondsend the user is also able to easily understand what you're trying to tell them. Next, whatever concept you choose, it should fit the target audience.
+19:5919 minutes, 59 secondsWhatever target audience that you are choosing for your design should be relevant and should I would recommend
+20:0820 minutes, 8 secondsyou put yourself in the the users's shoes, the target audience shoes and think about what you think they would
+20:1720 minutes, 17 secondswant in a watch face. What would you want in a watch face when you go to buy a product? What is the first thing that
+20:2320 minutes, 23 secondsyou would want to see in terms of color or in terms of like how the watch face is looking? What extra points are in the
+20:3220 minutes, 32 secondswatch face? What extra features are in the watch face? And hence we would also need high quality resolution designs to
+20:4120 minutes, 41 secondsbe submitted and something which can be said that there has been a lot of attention to detail in this design. we
+20:5120 minutes, 51 secondswould need um a lot of like a lot not even it should not be very complicated
+20:5820 minutes, 58 secondsalso but also it should be something that nobody has seen. So these are the top five points which if you keep in
+21:0621 minutes, 6 secondsmind when you're thinking of a concept or thinking of different ideas then I'm pretty sure that you could come up with
+21:1621 minutes, 16 secondsthe winning watch face and hence win all of the exciting prizes that we have.
+Chapter 11: File packaging instructions
+21:2621 minutes, 26 secondsOkay, coming to the most important part which is to submitting a design packaged design file. So we have shown a
+21:3621 minutes, 36 secondsstepby-step process of how you can save your design file into a packaged design
+21:4221 minutes, 42 secondsfile. So if you're using Adobe Creative Suit and in particular if you're using
+21:4921 minutes, 49 secondsAdobe Illustrator this is the process but the process is same for any Adobe
+21:5621 minutes, 56 secondssoftwares. So when you are ready with your design you can go to file and save
+22:0322 minutes, 3 secondsyour design as as whatever you want to save it as. And then once the design
+22:1022 minutes, 10 secondsfile is saved, you can again go to the file option.
+22:2222 minutes, 22 secondsUh can we go to the next slide?
+22:2622 minutes, 26 secondsYeah, you can go to the file option again and just below you can see a package option which when you click on
+22:3422 minutes, 34 secondsit, it takes you to a place it takes you to the folder that you want to save your design into. So you can go and find the
+22:4422 minutes, 44 secondsfolder save it as and press package. And then once you press okay when once you
+22:5022 minutes, 50 secondsspecify the file location and the name for the packaged file your packaged file is ready. And once you click on show
+22:5922 minutes, 59 secondspackage it would show you four four parts to it.
+23:0423 minutes, 4 secondsThe fonts the links the report and the file itself. So I would recommend you open the report and check if there are
+23:1323 minutes, 13 secondsany missing fonts and missing links. And once you have missing fonts as none and
+23:1923 minutes, 19 secondsmissing links as none, your design is good to go. This is a packaged design file and you have nothing missing in
+23:2723 minutes, 27 secondsthis. So this is perfect. But if there are any missing links, if there are any missing fonts, then unfortunately your
+23:3623 minutes, 36 secondsdesign would be disqualified and would not be able to go ahead in the ex in the deciding factor.
+23:4423 minutes, 44 secondsBut yeah, this is how you package your design file. But if you're using Figma to design, it's very easy. You just have
+23:5323 minutes, 53 secondsto share a editable link to the Figma file which would only have your watch
+24:0024 minutesfaces in that particular file and you can just submit the link directly and that is done there.
+Chapter 12: Portal submission guide
+24:1024 minutes, 10 secondsYeah. Can we go to the next slide? Okay.
+24:1224 minutes, 12 secondsI would like Chevy to take ahead from here. Uh Chevy you're on mute.
+24:2124 minutes, 21 secondsThanks Rebei. So now I'll tell you how you will be submitting everything on the dashboard. So as soon as you register
+24:3024 minutes, 30 secondsfor this uh watch face design challenge, you can see there are certain things mentioned at the top which is road map,
+24:3724 minutes, 37 secondssubmission, interaction, resources, challenges and announcement. Right? You need to go to the submission tab. Once
+24:4524 minutes, 45 secondsyou go to the submission tab on the ongoing submission you need to click on project submission. It can be either
+24:5224 minutes, 52 secondsAdobe or Figma. Once you are done with that you need to select the challenge name which is open innovation at this
+25:0025 minutescase. Right? Once this is done, there are few questions which you need to respond to them accordingly like about
+25:0825 minutes, 8 secondsbrief about the idea, preview of the image and the links like the package design link for Adobe and the editable
+25:1525 minutes, 15 secondslink for Figma. Once you are done there you may see an option as add a submission. So for every module that is
+25:2425 minutes, 24 secondsAdobe or Figma we have given 10 submissions for each particular module.
+25:2925 minutes, 29 secondsIt means you can submit 10 times. So if you have one design you can click on submit then you can click on add submission over there then you can
+25:3725 minutes, 37 secondssubmit your second design same on goes to third fourth fifth. There was one question in the comment section also
+25:4425 minutes, 44 secondsthat can we submit 20 designs like for Figma only no there is a limit for that you can submit 10 designs for Adobe and
+25:5325 minutes, 53 seconds10 designs for Figma. Right now here we have given sub there's one submission modification as well. So you have two
+26:0226 minutes, 2 secondsattempts per submission. It means say for example you have submitted once on submission one but then you thought that
+26:1126 minutes, 11 secondsyou can further refine your watch face design or you can further give a good brief about the watch face. So you can
+26:1826 minutes, 18 secondsgo and edit it. So this can be done only twice not more than that. So whatever if you can see two by two over there that
+26:2726 minutes, 27 secondsis the last attempt for that particular submission and you cannot make any submission or any changes to that. Uh I
+26:3526 minutes, 35 secondshope this is clear for everyone that there are 10 uh there's a limit of 10 for Adobe and uh 10 for Figma. Right. So
+26:4426 minutes, 44 secondsnow moving ahead the dos and don'ts I would like to cover.
+Chapter 13: Do's and don'ts
+26:4926 minutes, 49 secondsYes thank you. Uh as we all uh just saw the submission guidelines, there are a
+26:5626 minutes, 56 secondsfew dos and don'ts that we would like you to keep in mind when you're submitting. Firstly, to follow all of
+27:0327 minutes, 3 secondsthe submission guidelines. Please do not do not misread anything on the dashboard
+27:1027 minutes, 10 secondsand then submit and your submissions would be wrong and would be disqualified. Then uh the sec the next thing we would want you to maintain
+27:1927 minutes, 19 secondsoriginality to uh to design something that is come out of your creativity and
+27:2627 minutes, 26 secondsout of your own concept uh to use high quality assets, high quality graphics in in a high quality
+27:3427 minutes, 34 secondsresolution. The design itself should be of really good quality and the PGs that
+27:4227 minutes, 42 secondswe require you to submit should also be of high quality because that is the deciding factor of whether your design would go ahead or not.
+27:5427 minutes, 54 secondsWe would also need you to uh only use commercially free fonts. That is fonts
+28:0128 minutes, 1 secondthat are available to be used without any copyright issues.
+28:0628 minutes, 6 secondsAnd uh you can find a lot of these commercially free fonts online. There are a lot of sites that we have
+28:1428 minutes, 14 secondsmentioned in the design kit which you can look into and find the font site K
+28:2228 minutes, 22 secondssites which where you can go and easily you will find different fonts and uh we
+28:3028 minutes, 30 secondswould also recommend you to test the readability to see if you are able to view the
+28:3828 minutes, 38 secondsimportant information at first glance from a smaller angle. Uh we usually take
+28:4428 minutes, 44 secondsa 30° angle in the software to see if we can see all of the important data like
+28:5228 minutes, 52 secondstime, complications, day, date, etc. And if that is very clear
+28:5928 minutes, 59 secondscoming to the don'ts, as we mentioned, we do not want any existing designs.
+29:0529 minutes, 5 secondsPlease, please do even if it's very simple. We would want you to come up with your own creativity and your own
+29:1329 minutes, 13 secondsdesigns. Uh we would also not want you to overcrowd the screen. We appreciate a
+29:2129 minutes, 21 secondslot of complications being used, a lot of different uh things being visible,
+29:2829 minutes, 28 secondselements being visible on the watch face. But do not overcrowd it that you are not able to see all of the important
+29:3729 minutes, 37 secondsinformation at the same time. Uh AI usage is allowed. You can use AI to come
+29:4429 minutes, 44 secondsup with your concepts or your background images. But the whole design cannot be
+29:5229 minutes, 52 secondssubmitted from AI. We would not recommend you use AI in anything apart from thinking of a concept or coming up
+30:0130 minutes, 1 secondwith background images regarding the concept. Can we go to the next slide? Yeah.
+Chapter 14: Timeline and milestones
+30:0930 minutes, 9 secondsComing to the timeline, the registrations and submissions have already begun and we had be we had started this on 28th October 2026.
+30:2130 minutes, 21 secondsWe have the introductory session today that is the 5th November 2026.
+30:2730 minutes, 27 secondsWe have another session ask me anything session where in if you have any more questions you can come up on that
+30:3530 minutes, 35 secondssession and ask all of your doubts all of your questions and that is happening on 25th November 2026.
+30:4430 minutes, 44 secondsThe registrations and submissions closes on 6th December 2026 after which none of
+30:5230 minutes, 52 secondsthe designs would be qualified or would be taken ahead if you submit after 6th. The evaluation phase
+31:0131 minutes, 1 secondbegins on 8th December 2026 and all of the winners would be announced very soon
+31:0731 minutes, 7 secondson our social media pages and on a on all of your mail IDs.
+31:1731 minutes, 17 secondsCan we go to the next slide?
+Chapter 15: Closing encouragement
+31:2331 minutes, 23 secondsLastly, we believe that watch faces do more than just tell time. They they tell
+31:3031 minutes, 30 secondsa story and you can create any number of stories from a single watch face and you
+31:3731 minutes, 37 secondscan create as many themes as you would want in your designs. We want this to be
+31:4531 minutes, 45 secondsmore of a unique watch face idea than to just than to just have a watch face that
+31:5231 minutes, 52 secondstells time. We would appreciate if you if you add different personalities, different styles, and different
+32:0032 minutespreferences to your designs. We just want this to be an everyday interaction
+32:0732 minutes, 7 secondsof the user with the product to be more meaningful, to be more personal, to be more different, and to be something that they would also enjoy.
+32:1832 minutes, 18 secondsAnd so we would appreciate if you explore innovative experiences that the users would love wearing every day. And
+32:2832 minutes, 28 secondsyeah, I wish everybody all the best for the hackathon challenge.
+Chapter 16: Q&A session
+32:3332 minutes, 33 secondsAnd we could begin with the questions now.
+32:3832 minutes, 38 secondsYes. So I saw there are number of questions. The comment section is flooded with the questions. Great. So
+32:4632 minutes, 46 secondsI'll just start displaying [clears throat] the questions over the screen one by one. Yeah.
+32:5232 minutes, 52 secondsSo the first question is uh is the challenge specifically about designing smart watch faces or are there are multiple design categories?
+33:0233 minutes, 2 secondsNo, this is only about designing smart watch watch faces and you can design as any number of smart watch faces but this
+33:1133 minutes, 11 secondsis only of designing watch faces. You can have different themes for your design but there are no other design categories.
+33:2033 minutes, 20 secondsSo the next question is are Figma and Adobe alternative tools or do we need to submit design using both?
+33:2833 minutes, 28 secondsNo, you don't have to use both. You can use either Figma or Adobe or both. But
+33:3633 minutes, 36 secondsyou you can submit through both. But you don't have to use one design with Figma also one and the same design you continue in Adobe you can submit
+33:4433 minutes, 44 secondsdifferent designs with different softwares.
+33:5233 minutes, 52 secondsUh next question is can I take design ideas from AI?
+33:5733 minutes, 57 secondsUh yes you can take design ideas from AI. You can take your design concepts from AI. You can take your design
+34:0434 minutes, 4 secondselements or graphics also from AI. But the whole design with the time and complications and all of the other
+34:1334 minutes, 13 secondselements need to be done by you and not from AI. We will not accept any AI complete designs.
+34:2434 minutes, 24 secondsNext is uh how many do we have to submit? Uh one or can we submit more than one? So yes, you can submit uh
+34:3234 minutes, 32 secondsthere are a limit which is 10 designs for Adobe and 10 designs for Figma. So you can submit up to you can make up to
+34:4034 minutes, 40 seconds10 submissions for Adobe and 10 submissions for Figma. Next question is can we use Canva tool?
+34:4834 minutes, 48 secondsNo, unfortunately we do not recommend using Canva tool. You can use Canva tool for maybe the backgrounds but the whole
+34:5734 minutes, 57 secondsdesign the whole time all of those elements if we would need for it to be implemented we would need the correct
+35:0535 minutes, 5 secondssoftwares to be used that is Adobe creative suit and or Figma.
+35:1335 minutes, 13 secondsNext is is there a specific task flow we need to design for or is it just a simple screens?
+35:2235 minutes, 22 secondsThere's no particular task flow. It is just the front watch face of the smartwatch that you look at that is
+35:3035 minutes, 30 secondsvisible on the screen as well. We do not need any screens that you need to design. These are just watch faces that
+35:3835 minutes, 38 secondshave the time or few complications or the day date or them tracking with the progress bar.
+35:4735 minutes, 47 secondsSo yeah, you can design as many as you want in terms of watch faces. Animated designs valid question mark.
+35:5635 minutes, 56 secondsUnfortunately, we do not have animated this time but maybe if this is a success then we would have animated watch faces
+36:0436 minutes, 4 secondshackathon next year coming very soon.
+36:1036 minutes, 10 secondsNext question is are there any constraints regarding the watch example size, color, interactions, animation layout.
+36:1736 minutes, 17 secondsUh there are few constraints. We have a size constraint. You can choose from the multiple size options that we have given
+36:2536 minutes, 25 secondsin terms of the shape and the size resolution. Colors you can use anything.
+36:3236 minutes, 32 secondsYou can go wild interactions. You can have different complications, different layout options, different progress bars,
+36:4136 minutes, 41 secondsetc. But in coming to animations, like we just said, animations are not allowed. Maybe next year we would have
+36:4936 minutes, 49 secondsanimations, but for this time, no animations. It's just static images, static designs.
+37:0037 minutesNext is uh hi vehatches comes with circular squirrel and rectangular dials. Is there
+37:0837 minutes, 8 secondsa standardized pixel dimension or aspect ratio we should begin for?
+37:1437 minutes, 14 secondsYes. Uh we have a particular uh shape with the sizes given in the resolutions and we have multiple options of those.
+37:2337 minutes, 23 secondsYou can choose from a square or a circle and you can make it in those resolutions and that is the pixel size in which you can create your watch face designs.
+37:3637 minutes, 36 secondsNext is is there no presentation pitch deck or product road show required? Uh should the Figma file only contain the
+37:4537 minutes, 45 secondsURL? If not, it would be hard to explain the why in the design. Uh actually when you submit your designs there is a part where you can write your design concept.
+37:5637 minutes, 56 secondsSo there we would recommend you write the whole design idea the whole design concept that you had in your mind and
+38:0438 minutes, 4 secondsthe Figma file should only contain the design the watch face designs and maybe like a one two three numbering in which
+38:1238 minutes, 12 secondswhich would help you to write in the design concept as well. key. First watch face has this theme and the second watch
+38:2038 minutes, 20 secondsface has this theme. But in the Figma file, please do not add any statements, any design concept etc.
+38:3238 minutes, 32 secondsOkay, moving the next question.
+38:3638 minutes, 36 secondsAre there any design requirements like border padding or is edgetoedge fine?
+38:4238 minutes, 42 secondsAnd is the liner fourpoint grid scale still needed?
+38:4738 minutes, 47 secondsUh we have also mentioned this in the design kit but the borders and we have mentioned two inner two circles. One is
+38:5638 minutes, 56 secondsthe inner circle and one is the outer circle. Towards the outer circle we do not want any important critical
+39:0439 minutes, 4 secondsinformation to be placed over there. You can have all your decorations and the background elements. But in the inner circle you can add anything from the
+39:1339 minutes, 13 secondsinner to the outer circle. You can add the complications, the time, the day, the date, anything, any important information can be viewed. And the
+39:2239 minutes, 22 secondsfourpoint system uh that is upon your wish. If you wish to divide the design into 30° angles or 60° angles, you can
+39:3139 minutes, 31 secondsdo that. That would make your design even more better and equally divided among all the four coordinates.
+39:4039 minutes, 40 secondsYeah, we can go to the next question.
+39:4639 minutes, 46 secondsNext question is smart watch screens prioritize glancable information within 1 to two seconds in the 20% usability
+39:5439 minutes, 54 secondsevaluation. How does the jury weight creative art illustrations against practical readability?
+40:0240 minutes, 2 secondsUh yes I agree the glancible information should be viewed within 1 to two seconds
+40:0840 minutes, 8 secondsbut we have kept usability at 20% because we want ideas we want watch face
+40:1540 minutes, 15 secondsdesigns that nobody has thought of before and something very out of the box and something very creative. So even if
+40:2240 minutes, 22 secondsyou come up with something creative but the time is visible in that I think that is good to go and uh we have more
+40:3040 minutes, 30 secondsweightage on how creative you can be with your concepts how creative you can be with the ideas that you come up with.
+40:4240 minutes, 42 secondsNext is uh if you don't have paid software to participate could we use any free tool to participate is using only
+40:5040 minutes, 50 secondsAI tools in combination with these free tools against the rules for making the designs.
+40:5740 minutes, 57 secondsUh if you don't have any paid software for Illustrator and for Figma. Figma you
+41:0441 minutes, 4 secondscan use it for free until you uh do more than 30 to 40 projects at the same time.
+41:1141 minutes, 11 secondsUntil 30 40 projects it is free to use by everybody. And coming to illustrator software uh you have a trial period that
+41:2041 minutes, 20 secondsyou have and I'm sure in the trial period you get it for at least 3 to 4 weeks before you don't have access to
+41:2741 minutes, 27 secondsit. So you can use that. Uh coming to AI, you can use AI for your backgrounds or for the concepts but please do not
+41:3741 minutes, 37 secondsmake the whole idea by AI that will not be accepted.
+41:4541 minutes, 45 secondsNext is are embedded high restor texture allowed in the vector file or must every single element be a vector path?
+41:5541 minutes, 55 secondsNo. Uh you can use high high uh rest raster PNG images. Yes, you can use
+42:0242 minutes, 2 secondsthose graphics. Uh you don't not every single element needs to be a vector path. If there's a proper image that is
+42:1042 minutes, 10 secondsthe whole design, you can use that. The time, the complications, the day, date need to be a vector path that needs to
+42:1742 minutes, 17 secondsbe individual from the background or from the visual elements that you have put in the background. But you can use a
+42:2542 minutes, 25 secondsembedded high res texture PNG in the file.
+42:3242 minutes, 32 secondsOkay, moving to the next question. Uh we have what about watch face animation? What
+42:4142 minutes, 41 secondsabout watch face animation? Is animation allowed? And how will we submit the files format for animation?
+42:4842 minutes, 48 secondsUh no, we do not want any animated watch faces. Uh we only want static designs
+42:5642 minutes, 56 secondsand like we said maybe next year we would have animated watch faces the hackathon but for now we do not have animated watch faces.
+43:0943 minutes, 9 secondsNext question. Um, hi Shvi web. Is there a mandatory font
+43:2043 minutes, 20 secondsfamily we must use for the time and widgets or can we use custom typography as long as font families are packaged?
+43:2943 minutes, 29 secondsNeed clarity on this? Yes, you can use as many typography, as many fonts that you want in a design until and unless
+43:3843 minutes, 38 secondsall of the fonts that you're used are packaged. You can use I would recommend to use only two or three per design,
+43:4643 minutes, 46 secondsdifferent fonts. But uh you can it's it depends on you if you want the same family to be used or to have fonts from
+43:5443 minutes, 54 secondsdifferent families. But they need to be packaged in the design file. they need to be there the font file.
+44:0244 minutes, 2 secondsNow the next question uh we have is the inner circle and outer circle both should be from the sizes as mentioned
+44:1044 minutes, 10 secondsearlier or only the other circle from the specified dimensions.
+44:1944 minutes, 19 secondsNo, the inner circle and outer circle is two circles that we have made inside the
+44:2644 minutes, 26 secondsdimension that we have provided. The circular dimensions that we have given inside those inside that circle inside
+44:3444 minutes, 34 secondsthat dimension there would be two circles one towards the edge and one towards the center of the circle. That
+44:4044 minutes, 40 secondsis the inner and the outer circle. Uh if you have any more doubts regarding the circle and inner circle, you can check
+44:4744 minutes, 47 secondsthe design kit. We have included that in the design kit where you can see which is the inner circle and which is the outer circle and that changes for each
+44:5644 minutes, 56 secondsshape that you choose. Maybe if you're choosing a square also you would have a inner square and an outer square but it would be the same reflection as it is of the circle.
+45:0945 minutes, 9 secondsGreat. Now next question.
+45:1445 minutes, 14 secondsThere is one question. There are many digital watches wherein one can swipe left or uh right to have a different
+45:2145 minutes, 21 secondswatch faces. Can we submit a combination of two three watch faces of similar theme as one submission?
+45:2945 minutes, 29 secondsYes. Yes, you can submit two to three watch faces of the same theme as one submission. You can submit as many watch
+45:3845 minutes, 38 secondsfaces of the same theme as you wish in one submission.
+45:4545 minutes, 45 secondsOkay. Now, next question.
+45:5345 minutes, 53 secondsCustom fonts can be used.
+45:5645 minutes, 56 secondsYes, you can use custom fonts until and unless they are commercially free and you have the font file with you in the
+46:0446 minutes, 4 secondsdesign file or even if you're using it on Figma, you need to have a commercially free font that is
+46:1246 minutes, 12 secondscommercially available for everybody and anybody to use. Okay.
+46:2046 minutes, 20 secondsNow, next question.
+46:2346 minutes, 23 secondsIf I design a small uh if I design a smart watch face that looks just like analog luxury watch, is this permissible?
+46:3246 minutes, 32 secondsYes, you can go wild with your designs.
+46:3546 minutes, 35 secondsYou can design a analog luxury watch face as well. But please make sure that it is not something that already exists
+46:4546 minutes, 45 secondsand something that is very different and very unique. Yeah. Next question.
+46:5346 minutes, 53 secondsNext we have how should we organize our layer hierarchy in illustrator or Figma?
+46:5946 minutes, 59 secondsIs it expected that dynamic components are separated onto isolated clearly named layer from the static tile background?
+47:0847 minutes, 8 secondsYes, we it is recommended that if you have any complication like for example a
+47:1547 minutes, 15 secondsprogress bar with steps and the number of steps the user has done. So all of
+47:2247 minutes, 22 secondsthose three should be under one layer and the layer should be named as well so that it's easier for us to process it
+47:3047 minutes, 30 secondsand also to look at it and it would just be a little more sorted and uh clear for
+47:3747 minutes, 37 secondsyou as well when you're designing if it is under the same layer.
+47:4747 minutes, 47 secondsCan we get the developer support or tools to develop apps in smart watch?
+47:5547 minutes, 55 secondsUh if you're talking about apps in the smart watch phase, no, we do not have that and we do not want you to add any apps as well on the smartwatch phase.
+48:0548 minutes, 5 secondsThe smartwatch phase is to show time and any complications or anything else for
+48:1148 minutes, 11 secondsthe user and not to be not to have any apps on it.
+48:2248 minutes, 22 secondsShould we need to submit the design both in Adobe and Figma or is either one okay?
+48:2848 minutes, 28 secondsYou can submit it in Adobe as well as uh Figma both. It's completely up to you.
+48:3348 minutes, 33 secondsYou can either submit it on both or anyone, your choice.
+48:4048 minutes, 40 secondsUh, next question we have. Let's see if we have any more questions.
+48:4948 minutes, 49 secondsYes, only design watch faces or other UI elements like heart rate, UI, apps, etc.
+48:5748 minutes, 57 secondsUh, we would only want you to design a watch face. You can have the heart rate
+49:0449 minutes, 4 secondsicon, steps icon, calories icon on it and the icon corresponding to the number
+49:1049 minutes, 10 secondsof steps or calories they have uh burned throughout the day. But not to design the UI or the apps, nothing like that.
+49:2149 minutes, 21 secondsIt's just simple watchbased designs. Okay, there is one more question.
+49:2849 minutes, 28 secondsHi, I just read through the design kit.
+49:3149 minutes, 31 secondsA lot of it talks about analog faces recreated in digital formats. Are we required to follow that?
+49:3849 minutes, 38 secondsUh you don't have to follow that. You can create uh watch faces. You can make analog watch faces or digital watch
+49:4649 minutes, 46 secondsfaces as well. That is complete freedom that you have. Uh you can also recreate analog watch faces into digital format.
+50:0350 minutes, 3 secondsUh okay let's see if we have some more questions.
+50:1150 minutes, 11 secondsIs there a mandatory font family we may we must use for time and visits or can we use the custom typography as long as the font files are packed?
+50:2250 minutes, 22 secondsUh you can use any number of fonts in a design. It does not it is not compulsory
+50:2950 minutes, 29 secondsfor the time and the day date complications to have the same font but it is recommended to have some sort of
+50:3750 minutes, 37 secondssynchronicity in the time font and the complications font or day date font that
+50:4550 minutes, 45 secondswould increase the visual uh appeal of the watch face but the freedom is up to you. If you want you can do it. If you
+50:5450 minutes, 54 secondswant to have different fonts, that also works for us until or unless they are in the design file.
+51:1251 minutes, 12 secondsOkay, let's take one more question. This is the last question we're taking for the day. Okay.
+51:1851 minutes, 18 secondsSo, what specific details in the 200word concept note carry the most weight for the judges? The native artistic
+51:2651 minutes, 26 secondsinspiration or the target user persona or the functional explanation of the widgets?
+51:3251 minutes, 32 secondsUh the 200 word concept note is just an additional talking point to your design.
+51:4051 minutes, 40 secondsWhat truly matters is the design, the PNG that you submit. That is the first thing that we will be looking at and the
+51:4851 minutes, 48 secondsjudges would be looking at. And the concept note is also important. It explains your idea in a much diverse
+51:5851 minutes, 58 secondsway. But there's no particular way to go about it. Maybe you your whole concept note could be only about your
+52:0452 minutes, 4 secondsinspiration. It could be how it can help the target user or how it is very functional. But I would recommend you
+52:1252 minutes, 12 secondsput more uh more thoughts on the PNG and on the final design that you make.
+52:1952 minutes, 19 secondsAnd this is just an additional talking point that you can have.
+52:2452 minutes, 24 secondsI think we have covered almost there's one more question that uh someone has commented but can I use
+52:3352 minutes, 33 secondsmy own designed font? Unfortunately that is not allowed. Please do not design your own fonts because then that will be
+52:4052 minutes, 40 secondsvery hard for us to implement it on a smartwatch. Um
+52:4752 minutes, 47 secondsor um you can uh you can use any of the commercially free fonts that are available online.
+52:5852 minutes, 58 secondsI think we have covered almost all the questions so that we can wrap it up. But uh if still you guys have some questions
+53:0753 minutes, 7 secondsof course you can mail us at support plus titan uh wfdc at ratehacktoskll.com
+53:1453 minutes, 14 secondsand we would love to take your questions and answer all your queries and we cannot uh wait to see the watch face
+53:2153 minutes, 21 secondsdesigns you guys are actually submitting and thanks to web for this incredible session. It was indeed a great session where she covered everything end to end.
+53:3153 minutes, 31 secondsSo just thank you so much.
+53:3453 minutes, 34 secondsThank you so much. Thank you so much everyone for joining us today. Thank you everyone. See you soon. Okay. Bye-bye guys. Thank you.
+53:4153 minutes, 41 secondsBye.
+

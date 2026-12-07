@@ -1,0 +1,12 @@
+Participant Name: Mohammed Aasif
+Design Title: Ivory Jaali
+Tool Used: Adobe Illustrator
+Theme / Category: Cultural Heritage / Digital with Health & Fitness
+Package Name: 10_Ivory_Jaali.zip
+
+Concept Rationale (78 words)
+Ivory Jaali brings a light, airy marble palette to the wrist. Eight-point star and diamond openings are carved into ivory marble with soft relief shadows. Behind them, a pool of daylight sweeps from the left at dawn, over the top at noon, to the right at dusk, so the light itself tells the time of day. A lapis pietra-dura border holds inlaid flowers, and a lapis track grows with your steps. Palette: ivory ≈56%, stone ≈34%, lapis ≈11%.
+
+Fonts (SIL Open Font License, free for commercial use; files in Fonts folder)
+- Playfair Display Bold (time)
+- Jost Medium (date, steps, heart rate, battery)

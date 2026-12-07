@@ -1,0 +1,12 @@
+Participant Name: Mohammed Aasif
+Design Title: Bidriware
+Tool Used: Adobe Illustrator
+Theme / Category: Cultural Heritage / Luxury Analog with Health & Fitness
+Package Name: 08_Bidriware.zip
+
+Concept Rationale
+Bidriware turns Bidar's black-and-silver inlay craft into a luxury analog dial. The matte gunmetal dial carries original silver wire ornament: a geometric centre rosette, four scrolls and a dotted circle, framed by a silver-sheet bezel with brass-inlaid lozenges. The steps ring is a silver vine that grows with brass leaves. The unfilled part stays as an engraved groove, and at the goal the vine blooms at twelve. Silver sword hands with crossguards and a brass seconds hand keep it legible. Palette: gunmetal black (≈67%), silver (≈24%), brass accent (≈9%).
+
+Fonts (SIL Open Font License, free for commercial use; files in Fonts folder)
+- Cinzel SemiBold (day and date)
+- Jost Medium (steps, heart rate, battery)

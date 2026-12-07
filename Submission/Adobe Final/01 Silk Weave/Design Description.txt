@@ -1,0 +1,12 @@
+Participant Name: Mohammed Aasif
+Design Title: Silk Weave
+Tool Used: Adobe Illustrator
+Theme / Category: Luxury Heritage / Fitness & Metrics
+Package Name: 01_Silk_Weave.zip
+
+Concept Rationale (100 words)
+Silk Weave turns the dial into a Kanchipuram saree. Its persona is the professional who loves heritage craft but wants clear, data-first time. Colours are harmonious by proportion: 60% maroon shot silk, 30% aubergine pallu, 10% zari gold, with gold saved for time and progress. Functionally, steps weave the korvai join: twenty temple teeth, 500 steps each, led by a shuttle, and a lotus knot marks the goal. The serif time reads instantly; date, steps, heart rate and battery sit in ivory on calm ground. The zari ring stays decorative, and the Always-On face holds time and date in place.
+
+Fonts (SIL Open Font License, free for commercial use; files in Fonts folder)
+- Cormorant Garamond Bold (time, lining figures)
+- Jost Medium (date and values)

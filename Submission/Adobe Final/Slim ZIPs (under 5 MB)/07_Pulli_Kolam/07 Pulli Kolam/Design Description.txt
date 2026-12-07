@@ -1,0 +1,12 @@
+Participant Name: Mohammed Aasif
+Design Title: Pulli Kolam
+Tool Used: Adobe Illustrator
+Theme / Category: Cultural Heritage / Health & Fitness
+Package Name: 07_Pulli_Kolam.zip
+
+Concept Rationale
+Pulli Kolam brings a Tamil morning ritual to the wrist. Rice-white dots sit on a polished red-oxide floor, framed by a red-ochre kaavi border with a chain-kolam edge. Every step extends the line-around-dots kolam, drawn clockwise from twelve. Undrawn areas stay as bare dots, so progress reads at a glance. At the step goal the kolam closes and a brass diya is lit. Large turmeric-gold Eczar numerals sit on a calm dark plate so the time stays dominant. Palette: red-oxide (≈51%), dark kaavi plates and rice white (≈39%), turmeric/brass accent (≈9%).
+
+Fonts (SIL Open Font License, free for commercial use; files in Fonts folder)
+- Eczar Bold (time)
+- Jost Medium (day, date, steps, heart rate, battery)

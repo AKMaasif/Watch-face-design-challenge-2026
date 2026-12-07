@@ -1,0 +1,5 @@
+S="C:/Users/pc/AppData/Local/Temp/claude/d934f67eaa9a37de/43e5b68a-6153-4953-9ff9-1c86be1370a8/scratchpad"; cd "D:/Watch Face Design/Submission/Adobe Final/_poster source/01 Silk Weave"
+mkdir -p "$S/swp"; python tex.py "$S/swp" "$S/sw"
+"D:/Watch Face Design/_render_env/Scripts/python.exe" set.py "$S/swp/r" $1 $2 "$S/swp" 2>&1 | grep -iE "error|line |Traceback|Saved"
+J="D:/Watch Face Design/Posters/10. Monsoon Jaali"
+python "$J/comp.py" "$S/swp/r" "$S/sw/aiout/01_Active.png" "$S/swp/c.png" && python "$J/type.py" "$S/swp/c.png" "$S/swp/p.png"

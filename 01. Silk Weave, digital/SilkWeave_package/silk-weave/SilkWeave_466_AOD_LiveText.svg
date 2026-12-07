@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="466" height="466" viewBox="0 0 466 466">
+<title>Silk Weave — aod</title>
+<defs id="Defs_SilkWeave">
+  <linearGradient id="Grad_GoldBright" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFF4CF"/><stop offset="0.28" stop-color="#F6D27A"/>
+    <stop offset="0.55" stop-color="#D09A35"/><stop offset="0.78" stop-color="#A9741F"/>
+    <stop offset="1" stop-color="#EAC164"/></linearGradient>
+  <linearGradient id="Grad_GoldThread" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#B9832A"/><stop offset="0.5" stop-color="#F3CE72"/>
+    <stop offset="1" stop-color="#FFE7A6"/></linearGradient>
+  <linearGradient id="Grad_ZariAntique" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#E2BF6E"/><stop offset="0.5" stop-color="#B48A3C"/>
+    <stop offset="1" stop-color="#D7B062"/></linearGradient>
+  <radialGradient id="Grad_DialVignette" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0.55" stop-color="#12020A" stop-opacity="0"/>
+    <stop offset="1" stop-color="#12020A" stop-opacity="0.72"/></radialGradient>
+  <radialGradient id="Grad_DialCenterGlow" cx="0.5" cy="0.46" r="0.5">
+    <stop offset="0" stop-color="#12020A" stop-opacity="0.38"/>
+    <stop offset="0.45" stop-color="#12020A" stop-opacity="0.12"/>
+    <stop offset="1" stop-color="#12020A" stop-opacity="0"/></radialGradient>
+  <linearGradient id="Grad_SilkSheen" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFD9E6" stop-opacity="0"/>
+    <stop offset="0.22" stop-color="#FFD9E6" stop-opacity="0.16"/>
+    <stop offset="0.34" stop-color="#FFD9E6" stop-opacity="0.02"/>
+    <stop offset="0.52" stop-color="#FFD9E6" stop-opacity="0"/>
+    <stop offset="0.70" stop-color="#C77BFF" stop-opacity="0.08"/>
+    <stop offset="0.86" stop-color="#C77BFF" stop-opacity="0"/></linearGradient>
+  <radialGradient id="Grad_BorderBase" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0.84" stop-color="#3A0919"/><stop offset="0.93" stop-color="#2A0611"/>
+    <stop offset="1" stop-color="#16020A"/></radialGradient>
+  <clipPath id="Clip_Screen"><circle cx="233.0" cy="233.0" r="233.0"/></clipPath><clipPath id="Clip_InnerDial"><circle cx="233.0" cy="233.0" r="202.5"/></clipPath>
+</defs>
+<g id="SilkWeave_Aod_466x466" clip-path="url(#Clip_Screen)">
+<g id="BG_AOD_Black"><rect width="466" height="466" fill="#000"/></g>
+<g id="Ring_ZariBorder_AODHint">
+  <circle id="Zari_Hairline_Outer" cx="233.0" cy="233.0" r="229.0" fill="none" stroke="#5C4720" stroke-width="1"/>
+  <g id="Zari_TempleSpires_Outline"><g id="Zari_SpireHint_01" transform="translate(233.00 7.00) rotate(0.00)"><path d="M-8 0L0 14L8 0" fill="none" stroke="#6B5424" stroke-width="1"/></g><g id="Zari_SpireHint_02" transform="translate(291.49 14.70) rotate(15.00)"><path d="M-8 0L0 14L8 0" fill="none" stroke="#6B5424" stroke-width="1"/></g><g id="Zari_SpireHint_03" transform="translate(346.00 37.28) rotate(30.00)"><path d="M-8 0L0 14L8 0" fill="none" stroke="#6B5424" stroke-width="1"/></g><g id="Zari_SpireHint_04" transform="translate(392.81 73.19) rotate(45.00)"><path d="M-8 0L0 14L8 0" fill="none" stroke="#6B5424" stroke-width="1"/></g><g id="Zari_SpireHint_05" transform="translate(428.72 120.00) rotate(60.00)"><path d="M-8 0L0 14L8 0" fill="none" stroke="#6B5424" stroke-width="1"/></g><g id="Zari_SpireHint_06" transform="translate(451.30 174.51) rotate(75.00)"><path d="M-8 0L0 14L8 0" fill="none" stroke="#6B5424" stroke-width="1"/></g><g id="Zari_SpireHint_07" transform="translate(459.00 233.00) rotate(90.00)"><path d="M-8 0L0 14L8 0" fill="none" stroke="#6B5424" stroke-width="1"/></g><g id="Zari_SpireHint_08" transform="translate(451.30 291.49) rotate(105.00)"><path d="M-8 0L0 14L8 0" fill="none" stroke="#6B5424" stroke-width="1"/></g><g id="Zari_SpireHint_09" transform="translate(428.72 346.00) rotate(120.00)"><path d="M-8 0L0 14L8 0" fill="none" stroke="#6B5424" stroke-width="1"/></g><g id="Zari_SpireHint_10" transform="translate(392.81 392.81) rotate(135.00)"><path d="M-8 0L0 14L8 0" fill="none" stroke="#6B5424" stroke-width="1"/></g><g id="Zari_SpireHint_11" transform="translate(346.00 428.72) rotate(150.00)"><path d="M-8 0L0 14L8 0" fill="none" stroke="#6B5424" stroke-width="1"/></g><g id="Zari_SpireHint_12" transform="translate(291.49 451.30) rotate(165.00)"><path d="M-8 0L0 14L8 0" fill="none" stroke="#6B5424" stroke-width="1"/></g><g id="Zari_SpireHint_13" transform="translate(233.00 459.00) rotate(180.00)"><path d="M-8 0L0 14L8 0" fill="none" stroke="#6B5424" stroke-width="1"/></g><g id="Zari_SpireHint_14" transform="translate(174.51 451.30) rotate(-165.00)"><path d="M-8 0L0 14L8 0" fill="none" stroke="#6B5424" stroke-width="1"/></g><g id="Zari_SpireHint_15" transform="translate(120.00 428.72) rotate(-150.00)"><path d="M-8 0L0 14L8 0" fill="none" stroke="#6B5424" stroke-width="1"/></g><g id="Zari_SpireHint_16" transform="translate(73.19 392.81) rotate(-135.00)"><path d="M-8 0L0 14L8 0" fill="none" stroke="#6B5424" stroke-width="1"/></g><g id="Zari_SpireHint_17" transform="translate(37.28 346.00) rotate(-120.00)"><path d="M-8 0L0 14L8 0" fill="none" stroke="#6B5424" stroke-width="1"/></g><g id="Zari_SpireHint_18" transform="translate(14.70 291.49) rotate(-105.00)"><path d="M-8 0L0 14L8 0" fill="none" stroke="#6B5424" stroke-width="1"/></g><g id="Zari_SpireHint_19" transform="translate(7.00 233.00) rotate(-90.00)"><path d="M-8 0L0 14L8 0" fill="none" stroke="#6B5424" stroke-width="1"/></g><g id="Zari_SpireHint_20" transform="translate(14.70 174.51) rotate(-75.00)"><path d="M-8 0L0 14L8 0" fill="none" stroke="#6B5424" stroke-width="1"/></g><g id="Zari_SpireHint_21" transform="translate(37.28 120.00) rotate(-60.00)"><path d="M-8 0L0 14L8 0" fill="none" stroke="#6B5424" stroke-width="1"/></g><g id="Zari_SpireHint_22" transform="translate(73.19 73.19) rotate(-45.00)"><path d="M-8 0L0 14L8 0" fill="none" stroke="#6B5424" stroke-width="1"/></g><g id="Zari_SpireHint_23" transform="translate(120.00 37.28) rotate(-30.00)"><path d="M-8 0L0 14L8 0" fill="none" stroke="#6B5424" stroke-width="1"/></g><g id="Zari_SpireHint_24" transform="translate(174.51 14.70) rotate(-15.00)"><path d="M-8 0L0 14L8 0" fill="none" stroke="#6B5424" stroke-width="1"/></g></g></g>
+<g id="Date_DayDate"><g id="Date_DayDate_Value__Jost-Medium_24px"><text id="Date_DayDate_Value_Text" x="178.09" y="146.00" font-family="Jost" font-weight="500" font-style="normal" font-size="24" letter-spacing="3.2" style="font-variant-numeric:lining-nums;font-feature-settings:'lnum' 1" fill="#8E8270" >MON 23</text></g></g>
+<g id="Time_Digital"><g id="Time_Digital_Value__CormorantGaramond-Bold_134px"><text id="Time_Digital_Value_Text" x="90.63" y="262.00" font-family="Cormorant Garamond" font-weight="700" font-style="normal" font-size="134" letter-spacing="1" style="font-variant-numeric:lining-nums;font-feature-settings:'lnum' 1" fill="none" stroke="#E3BC62" stroke-width="1.6" stroke-linejoin="round">10:08</text></g></g>
+<g id="Complication_Steps"><g id="Steps_ThreadProgress">
+  <path id="Thread_Track_AOD" d="M70.0 300H372.0" stroke="#3A3226" stroke-width="1" stroke-dasharray="1 5" stroke-linecap="round"/>
+  <path id="Thread_Gold_AOD" d="M70.0 300H276.6" stroke="#C9A04E" stroke-width="2" stroke-linecap="round"/>
+  <circle id="Thread_Tip_AOD" cx="276.6" cy="300" r="3" fill="#E3BC62"/></g><g id="Steps_IconValue"><g id="Icon_Steps_Footprints" transform="translate(100.78 327.20) scale(1.16)"><path d="M7.2 1C10.2 1 11.6 4.2 11.4 8.2C11.2 11.4 10.2 13.6 7.4 13.6C4.4 13.6 3.2 11.4 3.2 8.2C3.2 4.4 4.4 1 7.2 1ZM4.2 15.6H10.6C10.8 18.6 9.6 20.6 7.4 20.6C5.2 20.6 4.0 18.6 4.2 15.6ZM21.8 6.4C24.8 6.4 26 9.8 25.8 13.6C25.6 16.8 24.6 19 21.6 19C18.8 19 17.8 16.8 17.6 13.6C17.4 9.6 18.8 6.4 21.8 6.4Z M18.4 21H24.8C25 24 23.8 26 21.6 26C19.4 26 18.2 24 18.4 21Z" fill="#6F6555"/></g><g id="Steps_Value__Jost-Medium_26px"><text id="Steps_Value_Text" x="141.38" y="352.00" font-family="Jost" font-weight="500" font-style="normal" font-size="26" style="font-variant-numeric:lining-nums;font-feature-settings:'lnum' 1" fill="#8E8270" >6,842</text></g></g></g>
+</g>
+</svg>

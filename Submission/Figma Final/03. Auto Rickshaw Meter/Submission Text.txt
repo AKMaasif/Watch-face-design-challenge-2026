@@ -1,0 +1,8 @@
+[SUBMISSION METADATA]
+1. Participant Name: Mohammed Aasif
+2. Design Title / Name: Auto Rickshaw Meter
+3. Tool Used: Figma
+4. Theme / Category: Youth / Lifestyle & Fitness (Digital)
+5. Concept Rationale:
+Auto Rickshaw Meter turns your wrist into the chunky yellow fare meter of an Indian auto, with the time glowing in big red LED segments. A little auto drives along a road of twenty meter lamps as your steps add up, and its fare is the calories you burn. Reach your goal and it pulls up at the chequered flag while the meter says TRIP COMPLETE.
+6. File Access Link / Package Name: https://www.figma.com/design/Zu1sJQBsYIxZg7LgQoGnB0/Auto-Rickshaw-Meter---Titan-WF-2026?node-id=3-2&t=PDUYbFhhn10fPvAj-1

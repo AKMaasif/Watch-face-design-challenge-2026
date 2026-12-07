@@ -1,0 +1,29 @@
+My plan is 20 different faces with no duplicates across Figma and Adobe, because repeats would waste slots and could look like padding. Adobe gets the premium Titan-style "Indian Craft" series, and Figma gets a younger, Fastrack-style series. That way the judges see you can design for both of Titan's audiences.
+
+**Adobe Illustrator, the Titan luxury series**
+
+1. Silk Weave, digital (done)
+2. Silk Weave, analog, with gold hands and the thread as the step ring
+3. Brass Astrolabe, analog
+4. Brass Astrolabe, digital
+5. Guilloché Live, analog
+6. Guilloché Live, digital
+7. Pulli Kolam: a dot grid where each loop gets drawn as you walk, and a diya lights up at 100%
+8. Bidriware: black metal inlaid with silver lines that grow as you get active
+9. Temple Bell: a brass dial where a bell pulse marks each hour
+10. Ivory Jaali: a stone lattice where light shines through more as the day goes on
+
+**Figma, the Fastrack youth series**
+
+1. Mehendi Lines
+2. Ink Time, with the fountain-pen nib
+3. Auto Rickshaw Meter: the time reads like a fare meter and distance is the "fare"
+4. Chalk & Slate: a classroom chalkboard where the time is written in chalk
+5. Kite Festival: a kite that climbs higher as your step goal fills
+6. Street Neon Sign: shop-sign tube lettering that flickers on as you move
+7. Filter Coffee: a steel tumbler that fills up as your hydration goal progresses
+8. Train Departure Board: a split-flap station board showing the time and your next goal
+9. Block Print: a hand-stamped fabric pattern that changes with each day of the week
+10. Monsoon Jaali: rain falling on a stone screen, with the number of drops following the forecast
+
+**Timeline.** There are 13 days left before December 6. If I build about two faces a day, that's around 10 days, with three days left for polish and submitting. I'd start with the six Adobe luxury faces since they're the strongest. Before you lock any of these in, it's still worth checking the Titan and Fastrack apps for overlaps. Should I go ahead with this plan, or do you want to swap any of them?

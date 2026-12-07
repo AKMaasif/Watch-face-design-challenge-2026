@@ -1,0 +1,13 @@
+Participant Name: Mohammed Aasif
+Design Title: Yantra Digital
+Tool Used: Adobe Illustrator
+Theme / Category: Luxury Heritage / Typographic Digital
+Package Name: 04_Yantra_Digital.zip
+
+Concept Rationale (97 words)
+Yantra Digital is for the design-conscious traveller who wants heritage you can read in an instant. The palette is red sandstone (about 60%), white marble and aged-brass plates (about 32%), and polished brass (about 9%) kept for the time, date, sun and rims. The 114 px Cinzel time is the largest element by far, engraved with shadow and highlight so it reads at a tilt. The sundial quadrant turns daylight into a glanceable arc. Steps, heart rate and battery sit on three engraved plates with dark lettering for strong contrast. A moon window completes the observatory story.
+
+Fonts (SIL Open Font License, free for commercial use; files in Fonts folder)
+- Cinzel Bold (time)
+- Cinzel SemiBold (date)
+- Jost Medium (values)

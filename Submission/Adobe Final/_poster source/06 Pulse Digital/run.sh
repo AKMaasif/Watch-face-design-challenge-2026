@@ -1,0 +1,5 @@
+S="C:/Users/pc/AppData/Local/Temp/claude/d934f67eaa9a37de/43e5b68a-6153-4953-9ff9-1c86be1370a8/scratchpad"; cd "D:/Watch Face Design/Submission/Adobe Final/_poster source/06 Pulse Digital"
+mkdir -p "$S/pdp"; python mk.py "$S/pdp" "$S/sw/fonts"
+"D:/Watch Face Design/_render_env/Scripts/python.exe" set.py "$S/pdp/r" $1 $2 "$S/pdp" 2>&1 | grep -iE "error|line |Traceback|Saved"
+J="D:/Watch Face Design/Posters/10. Monsoon Jaali"
+python comp.py "$S/pdp/r" "$S/pa/aiout/01_Active.png" "$S/pdp/c.png" && python "$J/type.py" "$S/pdp/c.png" "$S/pdp/p.png"

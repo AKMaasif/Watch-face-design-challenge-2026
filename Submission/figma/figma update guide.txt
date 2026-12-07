@@ -1,0 +1,14 @@
+For entries developed inside the Adobe ecosystem, you must provide a self-contained packaged design archive ensuring all external references remain intact.
+Packaged Design Folder (ZIP Archive):
+Use the native Package feature available in Adobe applications (e.g., InDesign, Illustrator) where applicable.
+Source File(s): Fully editable native source files (.ai, .xd, .psd, or .indd).
+Linked Assets: All embedded or linked raster graphics, vector vectors, textures, icons, and illustrations.
+Fonts: Document fonts included within the package (subject to permissible open-source or commercial redistribution licenses).
+Supporting Graphics: Any supplementary background layers, ambient dial elements, or contextual mockup files.
+Final High-Resolution Preview Exports:
+Export clear, high-resolution .png previews showing the final watch face in full resolution.
+Include previews of the default active state and ambient/always-on display (AOD) state if created.
+Design Description Metadata:
+Design Name: The official creative title of your watch face concept.
+Theme / Category: Selected style category (e.g., Minimalist, Luxury Analog, Fitness & Metrics, Retro-Futuristic, Typographic, Abstract Art).
+Brief Design Concept: A written statement between 50 and 100 words explaining the concept, target user persona, color harmony, and functional UX decisions.

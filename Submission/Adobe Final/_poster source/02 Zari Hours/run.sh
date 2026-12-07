@@ -1,0 +1,5 @@
+S="C:/Users/pc/AppData/Local/Temp/claude/d934f67eaa9a37de/43e5b68a-6153-4953-9ff9-1c86be1370a8/scratchpad"; cd "D:/Watch Face Design/Submission/Adobe Final/_poster source/02 Zari Hours"
+mkdir -p "$S/zhp"; python carve.py "$S/zhp" "$S/zh/fonts"; python tex.py "$S/zhp" "$S/sw"
+"D:/Watch Face Design/_render_env/Scripts/python.exe" set.py "$S/zhp/r" $1 $2 "$S/zhp" 2>&1 | grep -iE "error|line |Traceback|Saved"
+J="D:/Watch Face Design/Posters/10. Monsoon Jaali"
+python comp.py "$S/zhp/r" "$S/zh/aiout/01_Active.png" "$S/zhp/c.png" && python flames.py "$S/zhp/c.png" "$S/zhp/f.png" && python "$J/type.py" "$S/zhp/f.png" "$S/zhp/p.png"

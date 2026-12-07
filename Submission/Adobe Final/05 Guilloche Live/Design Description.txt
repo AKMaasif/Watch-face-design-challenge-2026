@@ -1,0 +1,12 @@
+Participant Name: Mohammed Aasif
+Design Title: Guilloché Live
+Tool Used: Adobe Illustrator
+Theme / Category: Luxury Analog / Health & Fitness
+Package Name: 05_Guilloche_Live.zip
+
+Concept Rationale (98 words)
+Guilloché Live gives executives haute-horlogerie craft and quiet health awareness in one dial. The palette is emerald (about 60%), silver engraving and bezel (about 30%), and rose gold (about 9%) for the hands, indices and applied plaques. The signature band is drawn from stacked ECG traces. At 72 BPM it shows twelve beats around the dial, and at 118 BPM it shows twenty, so heart rate becomes texture you can see. Dauphine hands, a small seconds sub-dial and a rose-gold BPM plaque keep the dial clear. Steps and date sit inside the inner dial, battery on the band.
+
+Fonts (SIL Open Font License, free for commercial use; files in Fonts folder)
+- Cormorant Garamond Bold (date numeral, lining figures)
+- Jost Medium (day, values, BPM, battery)

@@ -1,0 +1,8 @@
+[SUBMISSION METADATA]
+1. Participant Name: Mohammed Aasif
+2. Design Title / Name: Mehendi Lines
+3. Tool Used: Figma
+4. Theme / Category: Youth / Health & Fitness (Digital)
+5. Concept Rationale:
+Mehendi Lines draws henna on your watch as you move: every step adds fresh orange henna lines around the dial, and finished sections stain to a deep brown, just like real mehendi. The parts you haven't earned yet show only faint pencil guides, so your progress is a design you build through the day. When you hit your goal the whole band is complete and a spark appears at 12, with big bold time always front and centre.
+6. File Access Link / Package Name: https://www.figma.com/design/R8qzCOFpJBXJmmjdTAcXrd/Mehendi-Lines---Titan-WF-2026?node-id=0-1&t=kujBk8s7QuajAOSK-1

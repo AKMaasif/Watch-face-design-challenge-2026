@@ -1,0 +1,12 @@
+Participant Name: Mohammed Aasif
+Design Title: Temple Bell
+Tool Used: Adobe Illustrator
+Theme / Category: Cultural Heritage / Luxury Analog with Health & Fitness
+Package Name: 09_Temple_Bell.zip
+
+Concept Rationale (95 words)
+Temple Bell turns the sound of a South Indian temple bell into a watch face. A hammered bronze bezel with a kumkum lacquer groove frames a deep teal stone dial. A cast bell at the centre sends out concentric sound rings. Twelve small bells mark the hours, and the current one glows red. The hands are original: a bell-clapper hour hand, a temple-lamp minute hand and a seconds hand weighted with a tiny bell. Steps fill a kumkum sound track. Each hour the rings expand into a chime. Palette: teal ≈66%, bronze ≈24%, kumkum ≈10%.
+
+Fonts (SIL Open Font License, free for commercial use; files in Fonts folder)
+- Tenor Sans Regular (day and date)
+- Jost Medium (steps, heart rate, battery)

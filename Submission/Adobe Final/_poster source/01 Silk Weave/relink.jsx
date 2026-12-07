@@ -1,0 +1,1 @@
+(function(){app.userInteractionLevel=UserInteractionLevel.DONTDISPLAYALERTS;var b='/d/Watch Face Design/Submission/Adobe Final/01 Silk Weave/';var d=app.open(new File(b+'Silk Weave.ai'));var p=d.placedItems[0],q=p.position;p.relink(new File(b+'Links/Silk_Weave_Poster.png'));p.name="Silk_Weave_Poster";var r=p.file.fsName+" "+p.width+" "+p.position;d.save();d.close();return r;})();

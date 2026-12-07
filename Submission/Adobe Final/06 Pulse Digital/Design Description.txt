@@ -1,0 +1,12 @@
+Participant Name: Mohammed Aasif
+Design Title: Guilloché Live · Pulse Digital
+Tool Used: Adobe Illustrator
+Theme / Category: Luxury Digital / Health & Fitness
+Package Name: 06_Pulse_Digital.zip
+
+Concept Rationale (99 words)
+Pulse Digital is the digital companion to Guilloché Live, for executives who want fine craft and a crisp read. The palette is midnight blue (about 59%), silver (about 35%) and champagne gold (about 6%). Tapered champagne rules flank the date and battery. A clous de Paris dial is ringed by a guilloché band drawn from stacked heartbeat traces: at 72 BPM it shows twelve beats, at 118 BPM twenty. Large Jost numerals sit on polished silver. Champagne plaques carry heart rate and steps, battery sits below, and a champagne line on the band's inner rim fills with daily steps.
+
+Fonts (SIL Open Font License, free for commercial use; files in Fonts folder)
+- Jost Medium (time, day, values, battery)
+- Cormorant Garamond Bold (date numeral, lining figures)

@@ -1,0 +1,12 @@
+Participant Name: Mohammed Aasif
+Design Title: Brass Astrolabe
+Tool Used: Adobe Illustrator
+Theme / Category: Luxury Heritage / Analog Instrument
+Package Name: 03_Brass_Astrolabe.zip
+
+Concept Rationale (91 words)
+Brass Astrolabe is designed for the curious professional who loves heritage instruments. The palette is midnight indigo (about 60%), aged brass and red sandstone (about 30%), and a polished-brass accent kept for the hands, indices and progress arcs. Alidade-style hands with dark enamel slots read instantly. A slim sandstone-red seconds pointer adds life, and an orange arrow tracks a second time zone. The sun sub-dial tracks daylight between sunrise and sunset, and a moon-phase window sits inside it. Steps, heart rate and battery appear as engraved gauges, kept inside the dial.
+
+Fonts (SIL Open Font License, free for commercial use; files in Fonts folder)
+- Cinzel SemiBold (date)
+- Jost Medium (values)
